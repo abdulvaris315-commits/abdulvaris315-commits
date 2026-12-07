@@ -9,10 +9,11 @@
 
   <h1>Hey there, I'm Abdul Varis 👋</h1>
 
-  <!-- Animated Typing Text -->
-  <a href="https://github.com/abdulvaris315-commits">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=EC4899&center=true&vCenter=true&width=650&lines=BCA+Undergrad+%26+Full-Stack+Builder;Prototyping+AI+Apps%2C+3D+Web+%26+Systems+Tools;Mentoring+Students+in+Code+%26+Logic" alt="Typing SVG" />
-  </a>
+<!-- Animated Typing Text -->
+<a href="https://github.com/abdulvaris315-commits">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=BCA+Student%2C+mostly+coding;Messing+around+with+AI+%26+Web;Building+things+for+the+fun+of+it;BCA+Student;Just+doing+my+thing;Building+stuff+with+code;BCA+Undergrad;AI%2C+Web+%26+Random+Ideas;Making+things+work;BCA+Student+%28somehow%29;Trying+things+out;Currently+fixing+something;Software+%26+Systems;Building+at+my+own+pace" alt="Typing SVG" />
+</a>
+
 
   <br />
 
