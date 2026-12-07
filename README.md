@@ -1,33 +1,26 @@
+
 <div align="center">
 
-  <!-- Dark / Light Responsive Header Banner -->
+  <!-- Header -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d28d9,100:ec4899&height=210&section=header&text=Abdul%20Varis&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Coding%20Mentor&descAlignY=60&descSize=18&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:a855f7,100:6366f1&height=210&section=header&text=Abdul%20Varis&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Coding%20Mentor&descAlignY=60&descSize=18&animation=fadeIn" />
-    <img alt="Abdul Varis Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d28d9,100:ec4899&height=210&section=header&text=Abdul%20Varis&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Coding%20Mentor&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1e3a5f,100:60a5fa&height=200&section=header&text=Abdul%20Varis&fontSize=55&fontColor=e5e7eb&fontAlignY=38&desc=BCA%20Student%20%7C%20Just%20doing%20my%20thing&descAlignY=60&descSize=17&animation=fadeIn" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,50:93c5fd,100:3b82f6&height=200&section=header&text=Abdul%20Varis&fontSize=55&fontColor=1e293b&fontAlignY=38&desc=BCA%20Student%20%7C%20Just%20doing%20my%20thing&descAlignY=60&descSize=17&animation=fadeIn" />
+    <img alt="Abdul Varis Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1e3a5f,100:60a5fa&height=200&section=header&text=Abdul%20Varis&fontSize=55&fontColor=e5e7eb&fontAlignY=38&desc=BCA%20Student%20%7C%20Just%20doing%20my%20thing&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
   </picture>
 
-  <h1>Hey there, I'm Abdul Varis 👋</h1>
+  <h2>hey, i'm varis 👋</h2>
 
-<!-- Animated Typing Text -->
-<a href="https://github.com/abdulvaris315-commits">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=BCA+Student%2C+mostly+coding;Messing+around+with+AI+%26+Web;Building+things+for+the+fun+of+it;BCA+Student;Just+doing+my+thing;Building+stuff+with+code;BCA+Undergrad;AI%2C+Web+%26+Random+Ideas;Making+things+work;BCA+Student+%28somehow%29;Trying+things+out;Currently+fixing+something;Software+%26+Systems;Building+at+my+own+pace" alt="Typing SVG" />
-</a>
-
+  <!-- Animated Typing Text -->
+  <a href="https://github.com/abdulvaris315-commits">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=BCA+Student%2C+mostly+coding;Messing+around+with+AI+%26+Web;Building+things+for+the+fun+of+it;Just+doing+my+thing;Building+stuff+with+code;AI%2C+Web+%26+Random+Ideas;Making+things+work;Trying+things+out;Currently+fixing+something;Software+%26+Systems;Building+at+my+own+pace" alt="Typing SVG" />
+  </a>
 
   <br />
 
-  <!-- Pink Shields.io Badges -->
   <p>
-    <img src="https://komarev.com/ghpvc/?username=abdulvaris315-commits&label=Profile%20Views&color=ec4899&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=abdulvaris315-commits&label=visitors&color=60a5fa&style=flat-square" alt="Profile Views" />
     <a href="https://github.com/abdulvaris315-commits?tab=followers">
-      <img src="https://img.shields.io/github/followers/abdulvaris315-commits?label=Followers&color=ec4899&style=for-the-badge&logo=github" alt="GitHub Followers" />
-    </a>
-    <a href="https://github.com/abdulvaris315-commits?tab=repositories">
-      <img src="https://img.shields.io/github/stars/abdulvaris315-commits?label=Stars&color=ec4899&style=for-the-badge&logo=github" alt="GitHub Stars" />
-    </a>
-    <a href="https://www.linkedin.com/in/abdul-varis-5584713b2">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-ec4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/github/followers/abdulvaris315-commits?label=followers&color=60a5fa&style=flat-square&logo=github" alt="Followers" />
     </a>
   </p>
 
@@ -35,81 +28,68 @@
 
 ---
 
-### 🧑‍💻 About Me
+### a bit about me
 
-<table>
-  <tr>
-    <td width="60%">
-      <ul>
-        <li>🎓 Pursuing a <b>Bachelor of Computer Applications (BCA)</b> in Kerala, India.</li>
-        <li>🚀 Builder-first developer shipping <b>full-stack web apps</b>, <b>3D browser games</b>, and <b>computer vision controllers</b>.</li>
-        <li>🧠 Exploring <b>AI coding agents</b>, machine learning workflows (Apriori segmentation), and low-level system clones like mini-Git and Redis.</li>
-        <li>👨‍🏫 Passionate about <b>mentoring young coders</b> using simple, real-world analogies and hands-on projects.</li>
-        <li>⚡ Fun fact: Off-screen, you'll find me smashing shuttles on the badminton court or designing custom 3D-printable STL models.</li>
-      </ul>
-    </td>
-    <td width="40%" align="center">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="Coding GIF" />
-    </td>
-  </tr>
-</table>
+- 🎓 BCA student.
+- 💻 Usually messing around with code, AI, and web stuff.
+- 🎮 Making games and random projects when something catches my interest.
+- ⚽ Football is football.
+- 🏸 Badminton whenever I get the chance.
+- 🛠️ Still figuring things out.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### stuff i use
 
 <div align="center">
 
-  **Languages**
-  <br />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css" alt="Languages" />
-  </a>
+**Languages**
 
-  <br /><br />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css" alt="Languages" />
 
-  **Frameworks, 3D & Backend**
-  <br />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,fastapi,nodejs,supabase,qt" alt="Frameworks and Backend" />
-  </a>
+<br /><br />
 
-  <br /><br />
+**Frameworks & Tools**
 
-  **Data, Dev & Design Tools**
-  <br />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,blender,figma" alt="Tools" />
-  </a>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,fastapi,nodejs,supabase,git,github,vscode,linux" alt="Frameworks and Tools" />
 
 </div>
 
 ---
 
-### 💡 What I Do & Featured Builds
+### things i've been working on
 
-| Area | Focus & Highlighted Projects |
+| Project | |
 | :--- | :--- |
-| **🌐 Full-Stack & Web Apps** | Building responsive apps with Next.js, React & FastAPI — including **Prism-Convert**, **Markdown-Previewer-Table-Gen**, and **barber-site**. |
-| **⚙️ Systems & Core CS** | Implementing fundamentals from scratch, such as **Git-or-Mini-Redis-Key-Value-Store-** in systems languages. |
-| **🤖 AI, Vision & Data** | Creating webcam gesture controllers (**HandTracking-Module**) and retail customer segmentation pipelines (**smart-retail-segmentation-apriori**). |
-| **🎮 Interactive 3D & Games** | Developing browser-based 3D football mechanics (**penalty-shootout**) with Three.js and custom physics. |
+| [Prism-Convert](https://github.com/abdulvaris315-commits/Prism-Convert) | A little web tool |
+| [Markdown-Previewer-Table-Gen](https://github.com/abdulvaris315-commits/Markdown-Previewer-Table-Gen) | Markdown stuff |
+| [barber-site](https://github.com/abdulvaris315-commits/barber-site) | A website project |
+| [HandTracking-Module](https://github.com/abdulvaris315-commits/HandTracking-Module) | Messing around with computer vision |
+| [penalty-shootout](https://github.com/abdulvaris315-commits/penalty-shootout) | A football game project |
+| [smart-retail-segmentation-apriori](https://github.com/abdulvaris315-commits/smart-retail-segmentation-apriori) | Data and machine learning |
 
 ---
 
-### 📊 GitHub Analytics
+### github stuff
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=abdulvaris315-commits&show_icons=true&theme=tokyonight&title_color=ec4899&icon_color=ec4899&text_color=c0caf5&bg_color=1a1b27&hide_border=true" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulvaris315-commits&layout=compact&theme=tokyonight&title_color=ec4899&text_color=c0caf5&bg_color=1a1b27&hide_border=true" alt="Top Languages" />
-</div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdulvaris315-commits&theme=tokyonight&ring=ec4899&fire=ec4899&currStreakLabel=ec4899&background=1a1b27&hide_border=true" alt="GitHub Streak" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=abdulvaris315-commits&show_icons=true&theme=tokyonight&title_color=60a5fa&icon_color=60a5fa&text_color=c0caf5&bg_color=1a1b27&hide_border=true" alt="GitHub Stats" />
+
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulvaris315-commits&layout=compact&theme=tokyonight&title_color=60a5fa&text_color=c0caf5&bg_color=1a1b27&hide_border=true" alt="Top Languages" />
+
+  <br />
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdulvaris315-commits&theme=tokyonight&ring=60a5fa&fire=60a5fa&currStreakLabel=60a5fa&background=1a1b27&hide_border=true" alt="GitHub Streak" />
+
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:6d28d9,100:1a1b27&height=110&section=footer" width="100%" />
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:60a5fa,50:1e3a5f,100:111827&height=100&section=footer" width="100%" />
+
+  <sub>just building things, one project at a time.</sub>
+
 </div>
